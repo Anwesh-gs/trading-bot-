@@ -1,0 +1,19 @@
+2026-03-28 20:56:45 | cli | INFO | Trading bot started
+2026-03-28 20:56:45 | cli | INFO | Input — symbol:BTCUSDT side:BUY type:MARKET qty:0.01 price:None
+2026-03-28 20:56:45 | validators | DEBUG | Symbol validated: BTCUSDT
+2026-03-28 20:56:45 | validators | DEBUG | Side validated: BUY
+2026-03-28 20:56:45 | validators | DEBUG | Order type validated: MARKET
+2026-03-28 20:56:45 | validators | DEBUG | Quantity validated: 0.01
+2026-03-28 20:56:45 | client | INFO | Binance Futures Testnet client initialized successfully
+2026-03-28 20:56:45 | orders | INFO | Placing MARKET BUY order | Symbol: BTCUSDT | Qty: 0.01
+2026-03-28 20:56:47 | orders | INFO | MARKET order SUCCESS | OrderId: 13002425723 | Status: NEW | ExecutedQty: 0.000 | AvgPrice: 0.00
+2026-03-28 20:57:51 | cli | INFO | Trading bot started
+2026-03-28 20:57:51 | cli | INFO | Input — symbol:BTCUSDT side:SELL type:LIMIT qty:0.01 price:80000.0
+2026-03-28 20:57:51 | validators | DEBUG | Symbol validated: BTCUSDT
+2026-03-28 20:57:51 | validators | DEBUG | Side validated: SELL
+2026-03-28 20:57:51 | validators | DEBUG | Order type validated: LIMIT
+2026-03-28 20:57:51 | validators | DEBUG | Quantity validated: 0.01
+2026-03-28 20:57:51 | validators | DEBUG | Price validated: 80000.0
+2026-03-28 20:57:51 | client | INFO | Binance Futures Testnet client initialized successfully
+2026-03-28 20:57:51 | orders | INFO | Placing LIMIT SELL order | Symbol: BTCUSDT | Qty: 0.01 | Price: 80000.0
+2026-03-28 20:57:52 | orders | INFO | LIMIT order SUCCESS | OrderId: 13002427218 | Status: NEW | Price: 80000.00 | ExecutedQty: 0.000
